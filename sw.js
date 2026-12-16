@@ -1,4 +1,4 @@
-var CACHE_NAME = 'ChristmasSongs-cache-v1';
+var CACHE_NAME = 'ChristmasSongs-cache-v1.1';
 // include all the files for offline access
 
 // CACHE_FILES moved to file_lists.js
